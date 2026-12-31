@@ -4,8 +4,8 @@ class Opengrep < Formula
   version "1.2.0"
   
   if Hardware::CPU.arm?
-    url "https://github.com/opengrep/opengrep/archive/refs/tags/v2.2.0.tar.gz"
-    sha256 "4a4eee642d947521883507b5ff1a9fc9ca2fe59f0b1626566f47a8d151740faa"
+    url "https://github.com/opengrep/opengrep/archive/refs/tags/v2.3.0.tar.gz"
+    sha256 "2482ebbbd99227d052d89448bb021ac93ceb2d36056f76ddbcc21457eb211836"
   elsif Hardware::CPU.intel?
     url "https://github.com/opengrep/opengrep/releases/download/v1.2.0/opengrep_osx_amd64"
     sha256 "replace_with_actual_intel_checksum"
